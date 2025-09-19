@@ -1,0 +1,16 @@
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# OpenAI Gym Environment
+gym>=0.26.0
+gym[box2d]>=0.26.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Plotting and Visualization  
+matplotlib>=3.5.0
+
+# Physics Engine for Lunar Lander
+Box2D>=2.3.10
